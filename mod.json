@@ -1,0 +1,11 @@
+{
+    "geode": "4.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "smite.hide-spam-label",
+    "name": "Hide Spam Label",
+    "version": "v1.0.0",
+    "developer": "smite",
+    "description": "Hides the Spam Buffer label from PlayLayer"
+}
